@@ -1,0 +1,4 @@
+FrontEnd/vendor/
+BackEnd/vendor/
+node_modules/
+.env
